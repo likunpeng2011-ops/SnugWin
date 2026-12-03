@@ -1,0 +1,23 @@
+# Build & publish artifacts
+bin/
+obj/
+publish/
+build_preview/
+TestResults/
+
+# Third-party driver binaries & archives
+drivers/
+
+# IDE & user-specific files
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+*.DotSettings.user
+
+# Logs & local runtime state
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

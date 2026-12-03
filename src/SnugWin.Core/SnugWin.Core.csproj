@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- SnugWin.Core 严禁依赖 WPF 或 Win32 具体实现，保持纯 .NET 逻辑层 -->
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+</Project>
